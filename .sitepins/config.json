@@ -1,0 +1,11 @@
+{
+  "content": "content",
+  "media": "static/assets/images",
+  "public": "static",
+  "configs": [
+    "config/_default",
+    "data"
+  ],
+  "custom-commit": false,
+  "arrangement": []
+}
