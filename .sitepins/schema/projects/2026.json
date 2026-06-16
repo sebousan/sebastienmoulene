@@ -47,7 +47,7 @@
       "isDropdown": true,
       "referenceType": "folder",
       "referencePath": "content/projects_types",
-      "referenceExclude": "_index.md"
+      "referenceExclude": "_index.*.md"
     },
     {
       "name": "projects_solutions",
