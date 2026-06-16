@@ -1,0 +1,136 @@
+{
+  "file": "content/projects/2026/bluemaxmedia.en.md",
+  "name": "2026",
+  "fileType": "md",
+  "fmType": "yaml",
+  "template": [
+    {
+      "name": "isIndex",
+      "label": "IsIndex",
+      "type": "boolean",
+      "value": false,
+      "isIgnored": false,
+      "defaultValue": false
+    },
+    {
+      "name": "draft",
+      "label": "Draft",
+      "type": "boolean",
+      "value": false,
+      "isIgnored": false,
+      "defaultValue": false
+    },
+    {
+      "name": "date",
+      "label": "Date",
+      "type": "Date",
+      "value": "",
+      "isIgnored": false,
+      "defaultValue": "",
+      "alwaysUseCurrentDate": false
+    },
+    {
+      "name": "title",
+      "label": "Title",
+      "type": "string",
+      "value": "",
+      "isIgnored": false,
+      "defaultValue": ""
+    },
+    {
+      "name": "projects_types",
+      "label": "Projects Types",
+      "type": "string",
+      "value": [],
+      "isIgnored": false,
+      "defaultValue": "",
+      "isDropdown": true,
+      "referenceType": "folder",
+      "referencePath": "content/projects_types",
+      "referenceExclude": "_index.md"
+    },
+    {
+      "name": "projects_solutions",
+      "label": "Projects Solutions",
+      "type": "Array",
+      "value": [],
+      "isIgnored": false,
+      "defaultValue": ""
+    },
+    {
+      "name": "projects_tags",
+      "label": "Projects Tags",
+      "type": "Array",
+      "value": [],
+      "isIgnored": false,
+      "defaultValue": ""
+    },
+    {
+      "name": "image",
+      "label": "Image",
+      "type": "object",
+      "isIgnored": false,
+      "defaultValue": "",
+      "fields": [
+        {
+          "name": "src",
+          "label": "Src",
+          "type": "media",
+          "value": "",
+          "isIgnored": false,
+          "defaultValue": ""
+        },
+        {
+          "name": "screenshot",
+          "label": "Screenshot",
+          "type": "boolean",
+          "value": false,
+          "isIgnored": false,
+          "defaultValue": false
+        }
+      ]
+    },
+    {
+      "name": "place",
+      "label": "Place",
+      "type": "string",
+      "value": "",
+      "isIgnored": false,
+      "defaultValue": ""
+    },
+    {
+      "name": "projects_url",
+      "label": "Projects Url",
+      "type": "string",
+      "value": "",
+      "isIgnored": false,
+      "defaultValue": ""
+    },
+    {
+      "name": "datas",
+      "label": "Datas",
+      "type": "Array",
+      "value": [],
+      "isIgnored": false,
+      "defaultValue": "",
+      "fields": [
+        {
+          "name": "title",
+          "label": "Title",
+          "type": "string",
+          "value": "",
+          "isIgnored": false,
+          "defaultValue": ""
+        },
+        {
+          "name": "text",
+          "label": "Text",
+          "type": "string",
+          "value": "",
+          "isIgnored": false,
+          "defaultValue": ""
+        }
+      ]
+    }
+  ]
+}
