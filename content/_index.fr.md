@@ -31,8 +31,7 @@ blocks:
   
   - type: pushes
     heading:
-      title: Open-source
-      text: Je travaille tous les jours avec des frameworks open-source comme Bootstrap ou Hugo, c'est pour quoi je suis heureux de contribuer au mouvement en partageant mon travail sur mon framework Hugo.
+      title: Projets open-source
     column: 1
     items:
       - title: Hugolify, framework Hugo
@@ -43,6 +42,12 @@ blocks:
           blank: true
           text: Découvrir Hugolify
           url: https://uncinq.dev/notre-solution-et-produits/hugolify/
+      - title: Socle, framework-agnostic CSS
+        text: Packages indépendants de tout framework, couvrant les jetons (tokens), la réinitialisation (reset), les mises en page et les composants.
+        cta:
+          blank: true
+          text: Découvrir Socle
+          url: https://socle.uncinq.dev/
   
   - type: selected-projects
     section: projects
@@ -50,6 +55,7 @@ blocks:
     heading:
       title: Derniers projets réalisés
     items:
+      - 2026/minera
       - 2026/essentialparfums
       - 2026/bluemaxmedia
       - 2024/biver

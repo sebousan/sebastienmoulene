@@ -2,7 +2,7 @@
 isIndex: false
 draft: false
 date: 2026-11-02T15:15:15.410Z
-title: PWR Foil
+title: PWRFoil
 projects_types: Editorial
 projects_solutions:
   - Hugolify

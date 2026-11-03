@@ -9,10 +9,11 @@ projects_solutions:
   - Prestashop
 projects_tags:
   - CSS
+  - Design tokens
   - PHP
   - Smarty
 image:
-  src: https://res.cloudinary.com/uncinq/image/upload/v1785842745/minera_ohucar.png
+  src: https://res.cloudinary.com/uncinq/image/upload/v1793726906/minera_h6z6my.png
   screenshot: true
 datas:
   - title: Agence
