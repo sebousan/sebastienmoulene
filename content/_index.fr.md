@@ -4,13 +4,12 @@ title: Accueil
 hero:
   title: Développeur front-end senior indépendant spécialisé dans la conception de sites Web performants.
   text: Vivant à Bordeaux, en France, j’exerce ce métier depuis plus de 20 ans et je me spécialise dans la conception de sites Web performants (Core Web Vitals soignés), accessibles à tous et bas carbone.
-  cta:
-    text: Projets réalisés
-    url: /projets/
-  cta_second:
-    blank: false
-    text: Me contacter
-    url: /contact/
+  ctas:
+    - text: Projets réalisés
+      url: /projets/
+    - blank: false
+      text: Me contacter
+      url: /contact/
 blocks:
   - type: informations
     column: 2

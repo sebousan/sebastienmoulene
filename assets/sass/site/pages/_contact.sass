@@ -11,8 +11,12 @@
             margin-left: 0
             @include media-breakpoint-up(md)
                 width: 33.33333333%
+            @include media-breakpoint-down(md)
+                flex: 0 0 33.33333333%
+                min-width: 0
             img
                 border-radius: 50%
+                max-width: 100%
                 overflow: hidden
                 @include media-breakpoint-down(md)
                     max-width: 200px

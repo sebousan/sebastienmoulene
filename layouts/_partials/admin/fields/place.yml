@@ -1,0 +1,2 @@
+{{- $args := dict "label" "Lieu" "name" "place" -}}
+{{ partial "admin/widgets/string.js" $args }}

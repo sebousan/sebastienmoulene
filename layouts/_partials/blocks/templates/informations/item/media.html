@@ -1,0 +1,11 @@
+{{- /*
+  Override of hugolify-theme: its icon branch needs the icon partial of
+  hugolify-theme-icons, and renders an empty box with Bootstrap Icons. The
+  icon-{name} class is the one the font of hugolify-theme-bootstrap styles.
+  This site's information blocks carry icons only, never images.
+*/ -}}
+{{- with .icon -}}
+<div class="media media-icon">
+  <i class="icon icon-{{ . }}" aria-hidden="true"></i>
+</div>
+{{- end -}}

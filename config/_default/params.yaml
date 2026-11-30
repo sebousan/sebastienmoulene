@@ -43,3 +43,27 @@ admin:
       enable: false
     pages:
       enable: false
+    projects:
+      # The module's fields, plus this site's own (layouts/_partials/admin/fields)
+      fields:
+        - id
+        - is_not_index
+        - draft
+        - date
+        - title_page
+        - description
+        - place
+        - projects_url
+        - relation:
+            collection: projects_types
+            multiple: true
+        - relation:
+            collection: projects_tags
+            multiple: true
+        - projects_solutions
+        - projects_awards
+        - featured_image
+        - datas
+        - seo
+        - slug
+        - no_index

@@ -5,12 +5,12 @@ hero:
   title: Contact me
   text: >-
     Do not hesitate to contact me to design your next website. I am available by phone or by e-mail.
-  cta:
-    blank: true
-    text: Send me an e-mail
-    url: mailto:sebousan@gmail.com
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1758205367/sebastien-moulene_ft0yg7.jpg
+  ctas:
+    - blank: true
+      text: Send me an e-mail
+      url: mailto:sebousan@gmail.com
 blocks:
   - type: informations
     column: 3

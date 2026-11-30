@@ -1,0 +1,228 @@
+body: |
+  # Sébastien Moulène
+
+  > Développeur front-end senior indépendant à Bordeaux (France), spécialisé dans les sites Web performants, accessibles et bas carbone. Plus de 20 ans de métier.
+
+  ## Présentation
+
+  Vivant à Bordeaux, en France, j’exerce ce métier depuis plus de 20 ans et je me spécialise dans la conception de sites Web performants (Core Web Vitals soignés), accessibles à tous et bas carbone.
+
+  J’ai conçu des projets très variés, ce qui m’a conduit à me spécialiser dans l’intégration de sites à faible empreinte carbone et accessibles à tous, principalement des sites e-commerce et éditoriaux.
+
+  ## Certifications
+
+  - Maîtrise de la qualité en projet Web : certifié Opquast en 2022.
+  - Développer des sites Web accessibles : certifié Access42 en 2022.
+
+  ## Projets open source
+
+  - [Hugolify](https://uncinq.dev/notre-solution-et-produits/hugolify/), framework Hugo : solution pour créer facilement un site Web de grande qualité tout en ayant un espace admin dédié et simplifié.
+  - [Socle](https://socle.uncinq.dev/), framework-agnostic CSS : packages indépendants de tout framework, couvrant les jetons (tokens), la réinitialisation (reset), les mises en page et les composants.
+
+  ## Contact
+
+  N’hésitez pas à prendre contact avec moi pour concevoir votre prochain site Web. Je suis disponible par e-mail.
+
+  - [Page de contact](https://www.sebousan.com/contact/)
+  - [GitHub](https://github.com/sebousan)
+  - [LinkedIn](https://www.linkedin.com/in/sebastienmoulene)
+  - [Bluesky](https://bsky.app/profile/sebousan.com)
+  - [Un Cinq](https://uncinq.dev/) : nous développons des sites Web pérennes, accessibles à tous et à faible émission de carbone.
+
+  ## Projets réalisés de 2024 à 2026
+
+  Archives complètes depuis 2003 : https://www.sebousan.com/projets/
+
+  ### Jeantet — avocats (2026)
+  - Fiche : https://www.sebousan.com/projets/jeantet-avocats/
+  - Site : https://www.jeantet.fr/
+  - Lieu : Paris, France
+  - Type : Éditorial
+  - Solutions : Hugolify, Lawyerify
+  - Technologies : Jamstack, Headless CMS, Hugo, Sveltia CMS, Design tokens, CSS
+  - Client : Jeantet
+  - Studio : Bonhomme
+
+  ### 14 Pyramides — notaires (2026)
+  - Fiche : https://www.sebousan.com/projets/14-pyramides-notaires/
+  - Site : https://14pyramides.notaires.fr/
+  - Lieu : Paris, France
+  - Type : Éditorial
+  - Solutions : Hugolify, Lawyerify
+  - Technologies : Jamstack, Headless CMS, Hugo, Decap CMS, Design tokens, CSS
+  - Client : 14 Pyramides
+  - Studio : Bonhomme
+
+  ### PWRFoil (2026)
+  - Fiche : https://www.sebousan.com/projets/pwrfoil/
+  - Site : https://www.pwrfoil.com/
+  - Lieu : Canet-en-Roussillon, France
+  - Type : Éditorial
+  - Solutions : Hugolify
+  - Technologies : Jamstack, Headless CMS, Hugo, Decap CMS, Design tokens, CSS
+  - Agence : Villagers, Suisse
+
+  ### Minera (2026)
+  - Fiche : https://www.sebousan.com/projets/minera/
+  - Site : https://minera.org/
+  - Lieu : Paris, France
+  - Type : E-commerce
+  - Solutions : Prestashop
+  - Technologies : CSS, Design tokens, PHP, Smarty
+  - Agence : Cher Ami, France
+
+  ### Essential Parfums (2026)
+  - Fiche : https://www.sebousan.com/projets/essential-parfums/
+  - Site : https://www.essentialparfums.com/
+  - Lieu : Paris, France
+  - Type : E-commerce
+  - Solutions : Shopify
+  - Technologies : CSS, Liquid
+  - Agence : Cher Ami, France
+
+  ### Bluemax media (2026)
+  - Fiche : https://www.sebousan.com/projets/bluemax-media/
+  - Site : https://www.bluemaxmedia.com/
+  - Lieu : Annecy, France
+  - Type : Éditorial
+  - Solutions : Hugolify
+  - Technologies : Jamstack, Headless CMS, Hugo, Sveltia CMS, Bootstrap, SASS
+  - Agence : Villagers, Suisse
+
+  ### Creasenso (2026)
+  - Fiche : https://www.sebousan.com/projets/creasenso/
+  - Site : https://www.creasenso.com
+  - Lieu : Paris, France
+  - Type : Éditorial
+  - Solutions : Symfony
+  - Technologies : Bootstrap, Javascript, SASS, Twig
+  - Client : Senso
+  - Développement backend : 23Prod
+
+  ### La Filière CHR (2026)
+  - Fiche : https://www.sebousan.com/projets/la-filiere-chr/
+  - Site : https://www.lafilierechr.com/
+  - Lieu : Paris, France
+  - Type : Éditorial
+  - Solutions : Hugolify
+  - Technologies : Jamstack, Headless CMS, Hugo, Pages CMS, Bootstrap, SASS, Design
+
+  ### Etablissement Leonard (2026)
+  - Fiche : https://www.sebousan.com/projets/etablissement-leonard/
+  - Site : https://www.etablissementleonard.com/
+  - Lieu : Bordeaux, France
+  - Type : Éditorial
+  - Solutions : Hugolify, Handify
+  - Technologies : Jamstack, Headless CMS, Hugo, Pages CMS, Bootstrap, SASS, Design
+
+  ### OpenSVC (2025)
+  - Fiche : https://www.sebousan.com/projets/opensvc/
+  - Site : https://www.opensvc.com
+  - Lieu : Paris, France
+  - Type : Éditorial
+  - Solutions : Hugolify
+  - Technologies : Jamstack, Hugo, Bootstrap, SASS
+
+  ### Villagers (2025)
+  - Fiche : https://www.sebousan.com/projets/villagers/
+  - Site : https://www.villagers.ch
+  - Lieu : Genève, Suisse
+  - Type : Éditorial
+  - Solutions : Hugolify
+  - Technologies : Jamstack, Headless CMS, Hugo, Pages CMS, Bootstrap, SASS
+  - Agence : Villagers, Suisse
+
+  ### Quasar (2025)
+  - Fiche : https://www.sebousan.com/projets/quasar/
+  - Site : https://www.letsquasar.com
+  - Lieu : New-York City, USA
+  - Type : Éditorial
+  - Solutions : Hugolify
+  - Technologies : Jamstack, Headless CMS, Hugo, Decap CMS, Bootstrap, SASS
+  - Agence : Villagers, Suisse
+
+  ### Le Chaban — Cabinet dentaire (2025)
+  - Fiche : https://www.sebousan.com/projets/le-chaban-cabinet-dentaire/
+  - Site : https://www.lechaban.fr
+  - Lieu : Bordeaux, France
+  - Type : Éditorial
+  - Solutions : Hugolify, Medicalify
+  - Technologies : Jamstack, Headless CMS, Hugo, Decap CMS, Bootstrap, SASS, Design
+
+  ### Nicolas Gaillot — Relations immoblières (2025)
+  - Fiche : https://www.sebousan.com/projets/nicolas-gaillot-relations-immoblieres/
+  - Site : https://www.nicolasgaillot.fr
+  - Lieu : Bordeaux, France
+  - Type : Éditorial
+  - Solutions : Hugolify, Realestatify
+  - Technologies : Jamstack, Headless CMS, Hugo, Decap CMS, Bootstrap, SASS, Design
+  - Client : Nicolas Gaillot
+
+  ### Le Noailles (2024)
+  - Fiche : https://www.sebousan.com/projets/le-noailles/
+  - Site : https://www.lenoailles.fr
+  - Lieu : Bordeaux, France
+  - Type : Éditorial
+  - Solutions : Hugolify
+  - Technologies : Jamstack, Headless CMS, Hugo, Decap CMS, Bootstrap, SASS, Design
+  - Client : Le Noailles
+
+  ### Sensology (2024)
+  - Fiche : https://www.sebousan.com/projets/sensology/
+  - Site : https://www.sensology.io
+  - Lieu : Paris, France
+  - Type : Éditorial
+  - Solutions : Symfony
+  - Technologies : Bootstrap, Javascript, SASS, Twig
+  - Client : Senso
+
+  ### Biver (2024)
+  - Fiche : https://www.sebousan.com/projets/biver/
+  - Site : https://jcbiver.com/fr/
+  - Lieu : Genève, Suisse
+  - Type : E-commerce
+  - Solutions : Hugolify, Shopify
+  - Technologies : Jamstack, Headless CMS, Hugo, Decap CMS, Bootstrap, SASS, Javascript
+  - Client : JC Biver
+  - Studio : Bonhomme
+
+  ### Senso Art, Films, Photo, AI (2024)
+  - Fiche : https://www.sebousan.com/projets/senso-art-films-photo-ai/
+  - Site : https://www.senso.art
+  - Lieu : Paris, France
+  - Type : Éditorial
+  - Solutions : Symfony
+  - Technologies : Bootstrap, Javascript, SASS, Twig
+  - Client : Senso
+  - Développement backend : 23Prod
+
+  ### Hugolify (2024)
+  Solution Jamstack open-source pour créer facilement un site Web rapide, le plus accessible possible et à faible émission de carbone.
+  - Fiche : https://www.sebousan.com/projets/hugolify/
+  - Site : https://www.hugolify.io
+  - Lieu : Bordeaux, France
+  - Type : Éditorial
+  - Solutions : Hugolify
+  - Technologies : Jamstack, Headless CMS, Hugo, Decap CMS, Bootstrap, SASS, Design
+  - Client : Un Cinq
+
+  ### Perial Investment & Development (2024)
+  - Fiche : https://www.sebousan.com/projets/perial-investment-development/
+  - Site : https://id.perial.com
+  - Lieu : Paris, France
+  - Type : Éditorial
+  - Solutions : Wordpress
+  - Technologies : Bootstrap, Javascript, PHP, SASS, ACF
+  - Client : Perial
+  - Agence : Goodkids
+  - Studio : Noesya
+
+  ## English
+
+  > Freelance senior front-end developer based in Bordeaux, France, specialized in high-performance, accessible and low-carbon websites. Over 20 years of experience.
+
+  Certified in 2022 by Opquast (web project quality) and Access42 (accessible websites).
+
+  - [Home](https://www.sebousan.com/en/)
+  - [Projects](https://www.sebousan.com/en/projects/)
+  - [Contact](https://www.sebousan.com/en/contact/)

@@ -1,6 +1,6 @@
 en:
-  languageCode: en
-  languageName: English
+  locale: en
+  label: English
   title: Sébastien Moulène
   weight: 2
   permalinks:
@@ -11,8 +11,8 @@ en:
     projects_types: /projects/types/:slug
 
 fr:
-  languageCode: fr
-  languageName: Français
+  locale: fr
+  label: Français
   title: Sébastien Moulène
   weight: 1
   permalinks:

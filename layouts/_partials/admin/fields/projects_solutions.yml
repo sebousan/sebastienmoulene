@@ -1,0 +1,7 @@
+{
+  name: 'projects_solutions',
+  label: 'Solutions',
+  widget: 'list',
+  i18n: 'duplicate',
+  required: false,
+}
