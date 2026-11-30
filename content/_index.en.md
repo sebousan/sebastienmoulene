@@ -53,6 +53,7 @@ blocks:
     heading:
       title: Latest projects
     items:
+      - 2026/jeantet-avocats
       - 2026/minera
       - 2026/essentialparfums
       - 2026/bluemaxmedia
