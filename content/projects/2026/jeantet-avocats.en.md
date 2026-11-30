@@ -1,7 +1,7 @@
 ---
 isIndex: false
 draft: false
-date: 2026-18-10T10:34:08.410Z
+date: 2026-11-18T10:34:08.410Z
 title: Jeantet — avocats
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1795040689/jeantet_avjsdx.png
