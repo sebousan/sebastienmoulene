@@ -1,0 +1,43 @@
+{{- /* Schema.org for a project: a CreativeWork made by the organization behind
+       the site, see func/GetSchemaArticle.html, whose properties all belong
+       to CreativeWork. Its images are the featured one and those of the page,
+       see func/GetSchemaImages.html. Its date is when the project was made,
+       its datas (client, agency, director…) its creditText, see
+       func/GetSchemaDatas.html, its types are its genre, its tags its
+       keywords. Each of those taxonomies ships as its own module, and is only
+       read when the site declares it. */ -}}
+{{- $work := partial "func/GetSchemaArticle.html" (dict "page" . "type" "CreativeWork") -}}
+{{- $work = merge $work (dict "@id" (printf "%s#creativework" .Permalink)) -}}
+{{- with partial "func/GetSchemaImages.html" (dict "page" . "images" .Params.images) -}}
+  {{- $work = merge $work (dict "image" .) -}}
+{{- end -}}
+{{- with partial "func/GetSchemaDate.html" .Date -}}
+  {{- $work = merge $work (dict "dateCreated" .) -}}
+{{- end -}}
+{{- with partial "func/GetSchemaDatas.html" (dict "datas" .Params.datas "format" "text") -}}
+  {{- $work = merge $work (dict "creditText" .) -}}
+{{- end -}}
+{{- with partial "func/GetSchemaTerms.html" (dict "page" . "taxonomy" "projects_types") -}}
+  {{- $work = merge $work (dict "genre" .) -}}
+{{- end -}}
+{{- /* Site override: solutions (Hugolify, Shopify…) join the tags in keywords. */ -}}
+{{- $solutions := partial "func/GetSchemaTerms.html" (dict "page" . "taxonomy" "projects_solutions") -}}
+{{- $tags := partial "func/GetSchemaTerms.html" (dict "page" . "taxonomy" "projects_tags") -}}
+{{- with $solutions | append $tags | uniq -}}
+  {{- $work = merge $work (dict "keywords" .) -}}
+{{- end -}}
+
+{{- /* Site override: the awards won, and the live site of the project. */ -}}
+{{- with partial "func/GetSchemaTerms.html" (dict "page" . "taxonomy" "projects_awards") -}}
+  {{- $work = merge $work (dict "award" .) -}}
+{{- end -}}
+{{- with .Params.projects_url -}}
+  {{- $work = merge $work (dict "sameAs" .) -}}
+{{- end -}}
+
+{{- $webpage := partial "func/GetSchemaWebPage.html" (dict
+  "page" .
+  "mainEntity" (dict "@id" (index $work "@id"))
+) -}}
+
+{{- partial "commons/jsonld.html" (slice $webpage $work) -}}
