@@ -1,0 +1,14 @@
+{
+  "dependencies": {},
+  "devDependencies": {
+    "@fullhuman/postcss-purgecss": "^5",
+    "@hugolify/prettier-config": "^0.3.1",
+    "autoprefixer": "^10",
+    "js-yaml": "^5",
+    "postcss": "^8",
+    "postcss-cli": "^11",
+    "subset-font": "^2"
+  },
+  "name": "sebastienmoulene",
+  "version": "0.1.0"
+}

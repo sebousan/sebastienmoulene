@@ -5,12 +5,12 @@ hero:
   title: Me contacter
   text: >-
     N’hésitez pas à prendre contact avec moi pour concevoir votre prochain site Web. Je suis disponible par e-mail.
-  cta:
-    blank: true
-    text: M’envoyer un email
-    url: mailto:sebousan@gmail.com
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1758205367/sebastien-moulene_ft0yg7.jpg
+  ctas:
+    - blank: true
+      text: M’envoyer un email
+      url: mailto:sebousan@gmail.com
 blocks:
   - type: informations
     column: 3

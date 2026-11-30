@@ -1,6 +1,15 @@
 imports:
-- path: github.com/hugolify/hugolify-theme-projects-types
-- path: github.com/hugolify/hugolify-theme-projects-tags
-- path: github.com/hugolify/hugolify-theme-projects
-- path: github.com/hugolify/hugolify-theme
-# - path: github.com/hugolify/hugolify-admin
+
+  # Section modules
+  - path: github.com/hugolify/hugolify-theme-projects-types/v2
+  - path: github.com/hugolify/hugolify-theme-projects-tags/v2
+  - path: github.com/hugolify/hugolify-theme-projects/v2
+
+  # Styling layer, before the core theme so its layouts win
+  - path: github.com/hugolify/hugolify-theme-bootstrap # CSS and JS
+
+  # Core theme
+  - path: github.com/hugolify/hugolify-theme/v2 # HTML and Go Template
+
+  # CMS
+  - path: github.com/hugolify/hugolify-admin/v2

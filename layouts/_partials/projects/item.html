@@ -1,0 +1,7 @@
+{{- /*
+  Override of hugolify-theme-projects: a project is a text card, without image,
+  whose metas sit inside the link (projects/item/content.html).
+*/ -}}
+<article class="item project" {{- partial "func/SetAnim.html" (dict "element" "item") }}>
+  {{ partial "projects/item/content.html" . }}
+</article>

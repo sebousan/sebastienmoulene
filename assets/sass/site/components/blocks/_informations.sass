@@ -1,5 +1,17 @@
 .block-informations
-    .card
+    // hugolify-theme/v2 renders the items as a list, where
+    // hugolify-theme-bootstrap still lays out `> div`
+    ul.items
+        list-style: none
+        padding-left: 0
+        > li
+            @include make-col-ready()
+        @for $i from 2 through 6
+            &.items-#{$i} > li
+                @include media-breakpoint-up(lg)
+                    @include make-col($grid-columns / $i)
+    .item
+        --bs-card-bg: #{$gray-100}
         background-color: $gray-100
     .btn
         @extend .stretched-link

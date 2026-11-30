@@ -3,12 +3,11 @@ title: Home
 hero:
   title: Senior freelance front-end developer specializing in high-performance website.
   text: Living in Bordeaux, France, I have been working in this field for over 20 years, specializing in high-performance websites (Improved Core Web Vitals), accessible to everyone, and low-carbon.
-  cta:
-    text: Realized projects
-    url: /en/projects/
-  cta_second:
-    text: Contact me
-    url: /en/contact/
+  ctas:
+    - text: Realized projects
+      url: /en/projects/
+    - text: Contact me
+      url: /en/contact/
 blocks:
   - type: informations
     column: 2

@@ -1,0 +1,7 @@
+{
+  name: 'projects_awards',
+  label: 'Récompenses',
+  widget: 'list',
+  i18n: 'duplicate',
+  required: false,
+}

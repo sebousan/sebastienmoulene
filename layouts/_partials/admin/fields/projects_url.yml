@@ -1,0 +1,2 @@
+{{- $args := dict "label" "URL du projet" "name" "projects_url" -}}
+{{ partial "admin/widgets/string.js" $args }}

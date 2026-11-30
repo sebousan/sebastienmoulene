@@ -1,0 +1,15 @@
+{
+  "sum": "649bc152d25a75eb",
+  "dependencySources": {
+    "dependencies": {},
+    "devDependencies": {
+      "@fullhuman/postcss-purgecss": "github.com/hugolify/hugolify-theme-bootstrap",
+      "@hugolify/prettier-config": "github.com/hugolify/hugolify-theme-projects-types/v2",
+      "autoprefixer": "github.com/hugolify/hugolify-theme-bootstrap",
+      "js-yaml": "github.com/hugolify/hugolify-theme-bootstrap",
+      "postcss": "github.com/hugolify/hugolify-theme-bootstrap",
+      "postcss-cli": "github.com/hugolify/hugolify-theme-bootstrap",
+      "subset-font": "github.com/hugolify/hugolify-theme-bootstrap"
+    }
+  }
+}
