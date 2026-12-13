@@ -10,6 +10,10 @@ github.com/hugolify/hugolify-admin/v2 v2.0.0-65 h1:XUTfI7YVtiCT9uYUyM8rrZ5VkX8Nx
 github.com/hugolify/hugolify-admin/v2 v2.0.0-65/go.mod h1:lPDkZn5SuJ2zB96xU/kKH3gNWOovqgxutjgnBOin48M=
 github.com/hugolify/hugolify-theme-bootstrap v1.41.1 h1:XV4gG1Aq2kQ+ifo0DO+6b3xuZCrq/YoeD2byiWNEYXI=
 github.com/hugolify/hugolify-theme-bootstrap v1.41.1/go.mod h1:pkYnlkc5bsrtzdw96AGILn9pfVvyNpw6jhQEbEHEAsM=
+github.com/hugolify/hugolify-theme-icons v1.9.0 h1:lhBYhKpvmF8yDjioEnEj/pRlvvO2tMgBY/5e/jm8vWs=
+github.com/hugolify/hugolify-theme-icons v1.9.0/go.mod h1:qH/RNcmaZI1oa+xoU2W2aGGG3d1b9JEAIT54jfA5ufs=
+github.com/hugolify/hugolify-theme-icons-bootstrap v1.0.0 h1:Nu5uL9/pm0yUZSmoAYnTWZe/NZ4bJuxS2X4R8lQZD2c=
+github.com/hugolify/hugolify-theme-icons-bootstrap v1.0.0/go.mod h1:Uq4Q1U5HXlcAYoGFUBK05xYF5XU8+aeqlM/J7tzkpEQ=
 github.com/hugolify/hugolify-theme-projects-tags/v2 v2.1.0 h1:4GtHbywLatFb9it5TFA63UnGObCJuh45mdNKeGfzwQY=
 github.com/hugolify/hugolify-theme-projects-tags/v2 v2.1.0/go.mod h1:OwsmDhQ4WhmNDFhKkS9xBgaTmTYe2tPwEhwA3ALeLbo=
 github.com/hugolify/hugolify-theme-projects-types/v2 v2.1.0 h1:ZqsRuYmltGEoG43zgl8Hbgd86zRU8vx08fAwnPWZ8uU=

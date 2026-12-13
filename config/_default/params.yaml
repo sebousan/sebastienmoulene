@@ -7,6 +7,10 @@ image:
   retina:
     desktop: true
 
+# Icons: the content uses Bootstrap Icons names (hugolify-theme-icons-bootstrap)
+icons:
+  set: bootstrap
+
 # Javascripts
 animation: false
 bootstrap:

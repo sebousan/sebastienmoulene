@@ -9,6 +9,8 @@ require (
 	github.com/gohugoio/hugo-mod-jslibs-dist/popperjs/v2 v2.21100.20000 // indirect
 	github.com/hugolify/hugolify-admin/v2 v2.0.0-65 // indirect
 	github.com/hugolify/hugolify-theme-bootstrap v1.41.1 // indirect
+	github.com/hugolify/hugolify-theme-icons v1.9.0 // indirect
+	github.com/hugolify/hugolify-theme-icons-bootstrap v1.0.0 // indirect
 	github.com/hugolify/hugolify-theme-projects-tags/v2 v2.1.0 // indirect
 	github.com/hugolify/hugolify-theme-projects-types/v2 v2.1.0 // indirect
 	github.com/hugolify/hugolify-theme-projects/v2 v2.4.0 // indirect
