@@ -90,6 +90,9 @@
       "hugolify",
       "icon",
       "icon-bluesky",
+      "icon-brand-bluesky",
+      "icon-brand-github",
+      "icon-brand-linkedin",
       "icon-browser-safari",
       "icon-github",
       "icon-linkedin",
@@ -171,6 +174,7 @@
       "text",
       "title",
       "top",
+      "visually-hidden",
       "wordpress"
     ],
     "ids": null
