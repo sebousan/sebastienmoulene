@@ -20,8 +20,7 @@
     "tidy": "hugo mod tidy",
     "update": "hugo mod get -u",
     "update:all": "yarn update && yarn tidy && yarn upgrade",
-    "install:hugolify": "hugo mod get && hugo mod npm pack",
-    "build:icons": "node \"$(hugo config mounts | grep -o '\"dir\": *\"[^\"]*hugolify-theme-bootstrap[^\"]*\"' | head -1 | cut -d'\"' -f4)/scripts/build-icons.mjs\" && yarn build"
+    "install:hugolify": "hugo mod get && hugo mod npm pack"
   },
   "private": true,
   "workspaces": [

@@ -11,5 +11,9 @@ imports:
   # Core theme
   - path: github.com/hugolify/hugolify-theme/v2 # HTML and Go Template
 
+  # Icons: the engine, plus Bootstrap Icons (params icons.set: bootstrap)
+  - path: github.com/hugolify/hugolify-theme-icons
+  - path: github.com/hugolify/hugolify-theme-icons-bootstrap
+
   # CMS
   - path: github.com/hugolify/hugolify-admin/v2
